@@ -1,0 +1,26 @@
+id,name,price,brand,category
+1,Samsung Galaxy A55 8/256,32990,Samsung,Смартфоны
+2,Samsung Galaxy S24 8/128,65990,Samsung,Смартфоны
+3,Apple iPhone 15 128GB,72990,Apple,Смартфоны
+4,Apple iPhone 14 128GB,61990,Apple,Смартфоны
+5,Xiaomi Redmi Note 13 8/256,24990,Xiaomi,Смартфоны
+6,POCO X6 Pro 12/512,34990,POCO,Смартфоны
+7,Honor X9b 8/256,27990,Honor,Смартфоны
+8,Google Pixel 8 128GB,69990,Google,Смартфоны
+9,Ноутбук Lenovo IdeaPad Slim 3 15AMN8,45990,Lenovo,Ноутбуки
+10,Ноутбук ASUS VivoBook 15 X1504,52990,ASUS,Ноутбуки
+11,Ноутбук HP 15s fq5000,49990,HP,Ноутбуки
+12,Ноутбук Acer Aspire 5 A515,56990,Acer,Ноутбуки
+13,Ноутбук Huawei MateBook D 16,68990,Huawei,Ноутбуки
+14,Микрофон Fifine K669B USB,3490,Fifine,Микрофоны
+15,Микрофон HyperX SoloCast USB,4990,HyperX,Микрофоны
+16,Микрофон Maono AU PM461TR USB,4290,Maono,Микрофоны
+17,Наушники JBL Tune 720BT,5990,JBL,Наушники
+18,Наушники Sony WH CH520,5490,Sony,Наушники
+19,Наушники Soundcore Q20i,4990,Soundcore,Наушники
+20,Умные часы Xiaomi Watch 2,12990,Xiaomi,Смарт часы
+21,Умные часы Huawei Watch Fit 3,11990,Huawei,Смарт часы
+22,Планшет Samsung Galaxy Tab S9 FE,42990,Samsung,Планшеты
+23,Планшет Apple iPad 10 64GB,38990,Apple,Планшеты
+24,Портативная колонка JBL Flip 6,8990,JBL,Колонки
+25,Портативная колонка Anker Soundcore 3,6990,Anker,Колонки
